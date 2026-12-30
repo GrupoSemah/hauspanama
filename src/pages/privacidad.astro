@@ -1,0 +1,67 @@
+---
+import Layout from '../layouts/Layout.astro';
+import HeaderAstro from '../components/HeaderAstro.astro';
+import SocialFooter from '../components/home/SocialFooter.astro';
+---
+
+<Layout title="Política de privacidad | Haus Panama" description="Cómo Haus trata los datos personales que recibe y cómo solicitar su eliminación.">
+  <HeaderAstro />
+
+  <div class="font-helvetica relative w-full min-h-[calc(100vh-60px)] pt-6">
+    <div class="absolute inset-0 z-0">
+      <img src="/Logos/webbackground_dq3fdr.webp" alt="" class="w-full h-full object-cover opacity-10" />
+    </div>
+
+    <div class="relative z-10 container mx-auto px-4 md:px-6 max-w-4xl">
+      <h1 class="text-3xl md:text-4xl font-bold text-[var(--secondary)] mb-8 text-center">Política de privacidad de Haus</h1>
+
+      <div class="bg-white bg-opacity-90 rounded-xl p-6 md:p-8 shadow-sm">
+        <p class="mb-8 text-sm text-gray-500">Última actualización: 30 de diciembre de 2026</p>
+
+        <section class="mb-8">
+          <h2 class="text-2xl font-semibold text-[var(--primary)] mb-4">Quiénes somos</h2>
+          <p>Haus es una empresa inmobiliaria en Panamá, parte de Semah Group. Contacto: <a href="mailto:it@semah.com" class="underline">it@semah.com</a>.</p>
+        </section>
+
+        <section class="mb-8">
+          <h2 class="text-2xl font-semibold text-[var(--primary)] mb-4">Qué datos recibimos</h2>
+          <p>Recibimos los datos que usted entrega en los formularios de anuncios de Meta (Facebook e Instagram), en nuestro sitio web o por WhatsApp: nombre, teléfono, correo, proyecto de interés, rango de ingreso familiar y respuestas escritas. También recibimos su dirección IP, la página de origen y los parámetros de campaña.</p>
+        </section>
+
+        <section class="mb-8">
+          <h2 class="text-2xl font-semibold text-[var(--primary)] mb-4">Para qué los usamos</h2>
+          <p>Para contactarle sobre los proyectos, asignarle un asesor, dar seguimiento, enviar información comercial y medir campañas.</p>
+        </section>
+
+        <section class="mb-8">
+          <h2 class="text-2xl font-semibold text-[var(--primary)] mb-4">Con quién los compartimos</h2>
+          <p>Con nuestros asesores y con los proveedores que usamos para operar, como gestión de clientes, mensajería y alojamiento. No vendemos sus datos.</p>
+        </section>
+
+        <section class="mb-8">
+          <h2 class="text-2xl font-semibold text-[var(--primary)] mb-4">Cookies y medición</h2>
+          <p>Este sitio usa cookies y tecnologías similares de Google (Google Analytics y Google Ads) y de Meta (píxel de Meta), que envían a esas empresas información sobre su navegación para medir las visitas y los anuncios y, cuando corresponda, mostrar publicidad de Haus en otros sitios. Los formularios y el chat de Pipedrive también pueden usar cookies. Además, el sitio guarda en su navegador el origen de la visita (parámetros de campaña y página de referencia) por hasta 30 días.</p>
+        </section>
+
+        <section class="mb-8">
+          <h2 class="text-2xl font-semibold text-[var(--primary)] mb-4">Conservación</h2>
+          <p>Conservamos sus datos mientras sean necesarios para atender su solicitud y cumplir obligaciones legales.</p>
+        </section>
+
+        <section class="mb-8">
+          <h2 class="text-2xl font-semibold text-[var(--primary)] mb-4">Sus derechos</h2>
+          <p>Puede solicitar el acceso, la corrección o la eliminación de sus datos, u oponerse a su tratamiento, según la Ley 81 de 2019 de Panamá.</p>
+        </section>
+
+        <section id="eliminacion-de-datos" class="scroll-mt-24">
+          <h2 class="text-2xl font-semibold text-[var(--primary)] mb-4">Eliminación de datos</h2>
+          <p>Escriba a <a href="mailto:it@semah.com?subject=Eliminar%20mis%20datos" class="underline">it@semah.com</a> con el asunto "Eliminar mis datos" e indique su nombre y el teléfono o correo que usó. Le responderemos al mismo correo.</p>
+        </section>
+      </div>
+    </div>
+
+    <div class="mt-8">
+      <SocialFooter />
+    </div>
+  </div>
+</Layout>
